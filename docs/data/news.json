@@ -1,6 +1,6 @@
 {
  "title": "Мои новости",
- "updated": "2026-12-01T06:42:19+00:00",
+ "updated": "2026-12-02T04:08:04+00:00",
  "topics": [
   "СРО и стройка",
   "Технологии"
@@ -8,11 +8,25 @@
  "errors": [],
  "items": [
   {
+   "id": "durov/580",
+   "num": 580,
+   "channel": "durov",
+   "channel_title": "Pavel Durov",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
+   "date": "2026-12-01T19:16:53+00:00",
+   "text": "Speed gains across Telegram apps in the last 7 weeks:\n\n💬 Chat updates — 5× faster\n🚀 Video downloads — 4× faster\n👥 Opening groups — 8× faster\n📞 Call connection — 3× faster\n⚡️ File uploads — 3× faster\n\nThe fastest messaging app got faster.\nOur loading spinner is job-hunting 🥲",
+   "image": null,
+   "url": "https://t.me/durov/580",
+   "topics": [
+    "Технологии"
+   ]
+  },
+  {
    "id": "durov/578",
    "num": 578,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-29T11:36:19+00:00",
    "text": "🇪🇸 In February, we warned users in Spain about Sánchez’s attacks on digital freedom.\n\nNow his regulator is “investigating” Telegram — claiming our warning may have violated GDPR.\n\nIf the goal was silence, expect disappointment.\n\nGDPR protects privacy. Not politicians from criticism.",
    "image": null,
@@ -26,7 +40,7 @@
    "num": 574,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-26T15:26:13+00:00",
    "text": "Telegram gifts are the only NFTs still alive.\n\n📈 They are up 2.5x since issuance 1–2 years ago, despite crypto winter.\n\nThis week, P2P gift trading on Telegram moved on-chain:\n\n— Sales & offers run on smart contracts.\n\n— Grams go instantly to sellers' wallets.\n\n— Fees cut from 10% to 2% 🎉",
    "image": null,
@@ -40,7 +54,7 @@
    "num": 573,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-25T12:56:51+00:00",
    "text": "Someone offered me $1M for the @liar username on Telegram.  I want to believe the money is real.  But it's hard to trust a man who wants to be known as @liar 🤔",
    "image": null,
@@ -54,7 +68,7 @@
    "num": 572,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-24T21:48:27+00:00",
    "text": "Someone offered me $1M for the @liar username on Telegram.\n\nI want to believe the money is real.\n\nBut it's hard to trust a man who wants to be known as @liar 🤔",
    "image": null,
@@ -68,7 +82,7 @@
    "num": 569,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-22T22:17:13+00:00",
    "text": "The least realistic thing about GTA VI is that Jason and Lucia run a whole criminal operation without a single Telegram group.",
    "image": null,
@@ -82,7 +96,7 @@
    "num": 567,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-20T20:47:30+00:00",
    "text": "I was offered $256,000 for the @pride username on Telegram.\n\nI don’t need the username.\n\nBut if I sell, does that mean I sold my pride? 🤔",
    "image": null,
@@ -96,10 +110,10 @@
    "num": 566,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-19T22:12:20+00:00",
    "text": "Apple finally made a phone that’s both too big and too small.\n\nIt folds in half. Just like your enthusiasm.\n\nWe still made Telegram look incredible at both wrong sizes.\n\nWe do a lot of charity work.",
-   "image": "https://cdn4.telesco.pe/file/dGPEMHPUGUYaEg-MvliCE_5hOcso76hg8tlsp4MVLuVecflBMwcf7U--_hZTvO4lkL0fVgtwg3lsQ1jKa3IzYD7V72YuS1Ka99uVrprIBOMYAXdOh-ztcyoCdFdzsxKDhyHCTyWAM6k7KmISHjTncUoomYatx_VGwJvSpiyTo6Ssbij-Rq7HkBpmTLnESE2Rd7VhtznmXvQMONpNJFN5nmawJx-SBCv5yK0wnVJ9kYdyDHJaMc1Ed2Ps2tpjJEJH8AX3xvcfNLoNklgTg_P87bJinPG9zd41AvGlA6GZyEKGzsjHY0ZF7HqJH7l7FwnFiGe5rzmFvZM3HHJuvKRWsA",
+   "image": "https://cdn4.telesco.pe/file/Ip00g_GM8kNUqm-4lskCBr8QHYdFSgwH63r1fx7RU8Pjd5fTqSs6jOK5UwUaeoMBizNRVOKtuaJRuuSTTVVp2EneOZZomm3KaUFNCaFLL2q0cHGuo9D46YOQEmyZ1omsUfTop24CSIOwXlY6kQT3w0NLBUj4CqdaIFiiNB-twbZCu1KBZmUmZdWthpILtgB7A6kGDtTe48v9G1XwCgyuKx8mUSqU4040tLW-C7snPxW1YAg5Iw1fmsmRlSm8z2bC2UmfSqaZaEkx04U2c1JT_HVWgMSKdT4yMqx7OTtWZkCm7LiWqTkDkfe6EYikpZgBt16Yxis4hc42747IeKVw_Q",
    "url": "https://t.me/durov/566",
    "topics": [
     "Технологии"
@@ -110,7 +124,7 @@
    "num": 565,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-18T17:42:19+00:00",
    "text": "🇮🇶 Iraq blocked Telegram (2nd time this year).\n\nWe feel sorry for the Iraqi people.\n\nBut we won’t censor free political speech.\n\nRegardless of how we are asked. ✊",
    "image": null,
@@ -124,7 +138,7 @@
    "num": 564,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-17T19:12:44+00:00",
    "text": "⭐️ Telegram bots and mini apps can accept only Stars (*Grams) for digital services.\n\nWhy? Apple and Google rules require Stars.\n\n💎 But users can buy Stars with Grams on Fragment.\n\n🔓 VPN bots in authoritarian countries are exempt.\n\nThey do God’s work and can take any payment 🤩",
    "image": null,
@@ -138,10 +152,10 @@
    "num": 556,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-11T12:27:06+00:00",
    "text": "👛 Over 1 million self-custodial Gram wallets activated on Telegram in the last 48 hours alone.\n\n🥇 Gram is today’s #1 gainer among the top 100 coins by market cap, +14% in 24 hours.",
-   "image": "https://cdn4.telesco.pe/file/q27h_JK7FI9hKmGLB0rgpRJOLWLaxgw4KXzdzWoGhd-QT0Ci3bbD5yqFgmkeDuv7SnCQAnCtrqMkrVI-3yUM92yHTVzIE6yi0wdV-WohlsUMOJE_4PFey6gQzX2e0p5N9BNhjMy3BanhPEK2atorLyRpAr9lnpyu17ARnLeYuBJy1TtKo8OHJ6NFU1q3-oPpjvJA_02msy2MO81NEU7iAAeWuhGU2RFOYCMfwTcKS73tzEN3OSG46r3AfGDYtS7PaAWCCBCa5nStvzgHxleyVYAVx_VDTmQXVKJdfIUIM91NByARmJUDflrKlPfIxzNDgFWmgajK9tQGD8X0ibwP4w.jpg",
+   "image": "https://cdn4.telesco.pe/file/Y1pOESRMbrdHSO5zLYg54fzaFa79l9vcGwIlJKQGb_yAOVJIHMw_Q0AUCCt0bhrYIZyzbroGHnHcJL44PSnAAFR9HiiI-JGYR1X8S73WctxZGse1CgBcPRNjgGo8e870D7bADkbMSQrBLrGjmB6qg0MANfy_3c9_sccBMiliea_oXPQdHFTMPqqY_AScSSNCV6yjPX4dgwX9LNCgpIjVvl0aLaykgkoam-vaoTX12qddYi62kZCNFQfGwPZUnQMFya4Anyru7OPfzfKmzwm186qHIPGTGGYtRRpkIAB9nRxOiPKpbM5nByo4vC-1jbSEbHq6VTctCWXQ6sbbwpG72w.jpg",
    "url": "https://t.me/durov/556",
    "topics": [
     "Технологии"
@@ -152,10 +166,10 @@
    "num": 554,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-10T12:59:06+00:00",
    "text": "Any Telegram message can now become an app.\n\n⚡️ Downloads instantly (just 4 KB)\n🎨 Interactive and natively rendered\n💸 Payments and viral mechanics built in\n\n🛠 Build your own. More info and docs for devs: https://t.me/BotNews/122",
-   "image": "https://cdn4.telesco.pe/file/BMxXTqJwFiT8vgmFhIPaFh8AkKVa_wvxKJxjDKDFOfLoKu92XFR_rETTGObS_fikjL7Szal8rmX7ZNLGFH-816g7LW-O9Po8cZgXZDcQRRRO2mNe1HszZ2zW9GKnrUzMuuZeM0RzH1r5-Yx1Pf7KIvggdCAwEWCRQMGLu5vLHmPXDrwEoFMywYgJmotKSZlAUqPWfhGVd5adOOrED7mVP45WW0XL5OfFpxTtN1GZLUq_lJy8oCd5iKtlN2dTU8uVu3_-5lp88jAQ7QwPs9C5U52T8VknJ9T_UQ_HrkqFUwJFz2X0_OEEWqK-hUe23IdNHvQHTbJij4jc7GGzfXwcZQ",
+   "image": "https://cdn4.telesco.pe/file/AHiEd5S2pMnAue_R_OriM-Fa_G_tcSL931Q46zFBT6JkzC8YQPnTg9oq-PUOOh4e56347NTruSjBxIwhptDwG3tpqKKcIGtSxjdsZj1X0SbcAa-ZcdWeyyYuphcMdIgYKhsKblch8wuhISZhDsh7BkNt5Sojwcmc-s6o590onOjAddpr6Pv4oKRkiWCyhb6EK_2qanwI6vPk12J80GPhdiW0W_FFChNehENh_oM7-kJ0N4cQIWVCcRAYxkL6B-rYgaFph0_LyyGJm78yTGB6AV8XLENZj56YtQVZbKOM6TNHiI-RoYX2mIaEOtm34ADb8VUoGQsiHv5uLgYjkozviw",
    "url": "https://t.me/durov/554",
    "topics": [
     "Технологии"
@@ -166,10 +180,10 @@
    "num": 553,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/RqORChR6gSAlJ0-2SVM-Zww8j_ar0TQRPtv69tY-LoVeBKl53tI1GEsIyFZqaep8Iv5rFIPEQfW24HKLFqSUQoLakVCpQI73HTvbpOGjM9kJz4pU_1cczrUb88SFkb8fuz1RJx11CnV3FpOxPytCLcgxBVvc5521A4b4TbcRxH4IbW3XV_hXeoM56UwVT0IKQBIyEsWH828tUycSg7lYiGGd7khCGsg5LE1udmKLKhGk5GWbkbkQlc9o1roiuO81JmUxsrhA9VIRVr5KrZ9P9MJZP_C4OkyxFqwWYf6Ue429mHLLTe9vGOALfgRbIqB7Rd-ZRIyDV0ukExosw9t9mQ.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/jbQT3fS29UmJPv484eQ8i9mGzt0W34uPtN_pkts9hk8aidfnUbnYrH-l4TepgL7Vu-t_0TSyUaE8XZabtMODRDq5GAH5wGAn6HUIe0S_AD29VobJSMFkZZhkmjEvSsERT0zCUpXMl66RfOC5dokUAS_pw2Ey13I7XI-m81B4incnGne9CgVzDkRNhXe0SqEgtRaO3tXxEaOMm9vENid28JWDSLq_8-Z2BGtAcEfypj9bFW-YcYijScgurvpqVl0834lh8PmM0TF2RoE7C5WCG7Ld9HgX4Rg9bQKDv9wHPtAgC8-AXquZodi7uL2L11XCIy9ms-dGEFCBNBrlkhZ_EA.jpg",
    "date": "2026-11-09T13:00:39+00:00",
    "text": "700K+ self-custodial wallets created on Telegram in the last 48 hours alone.\n\n🦠 Adoption spreads virally. A wallet activates the moment someone receives Grams.\n\n💪 The crypto revolution is going strong.",
-   "image": "https://cdn4.telesco.pe/file/D7ikCUGmryRzYcFnhbvrIkO2AiXu_MoQ1mwxDkcwlqbwzGpf0bKSAOfyrxqdplcwKcgMOSnLR0bLqQkY45gXOg_CMJzBaq0TUGFn0LJJcSn0qkULVbCjAFBLqnXFqml9efUt3wjjCFFyOw9ZpU01f6lxut6_nVPbIRmV49pZoiK5B8lb7iUr9vcQl8q6AnGz4IjLFu8_o731nhr0u0WZcDCKUiukE2w5ZReXvpaH1EUp8cHniO0f3rNB5wTBPg893UEJURX0DpTFEWuX1cC47eTtykqec4TW5GdGQot86zgtDw0Ou1ER24cV1FSLMLL3xbl-eiKKr0D29hg0csl4jA.jpg",
+   "image": "https://cdn4.telesco.pe/file/ks8OiH3ZeIsVDTguuiJf8NNz4762eyXCcK-88wpWST5mIApgNxINj5xxArrJXAAuxYlZ5lGWNcPwBK4ltxstTl0wo_R0ddQsX0BrELZtj2CtmHjoZblMo3krmCzvr1xCmnzZSGPjJuHvzJ9kSbd1AwCLSW9HLmKtbak4p4-AARuskq_N-SQoIeL1Fyb1AzDDmrKd0gWDTno1jH4ogBzblxAP4_Kl3KQs0OkItXuTFcaiQKrycpyrJg-g4oM_Ow8tI4jNlZVAbv38RrwHhBmajm0z6UC43cJFBCfPVhxZ2RbWTPoUiKjf3igFGN8BpZaWIhH5RS4euY1lLdJ5fKuoVQ.jpg",
    "url": "https://t.me/durov/553",
    "topics": [
     "Технологии"
