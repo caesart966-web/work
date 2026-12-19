@@ -1,6 +1,6 @@
 {
  "title": "Мои новости",
- "updated": "2026-12-19T20:05:52+00:00",
+ "updated": "2026-12-19T23:19:37+00:00",
  "topics": [
   "СРО и стройка",
   "Технологии"
@@ -143,20 +143,6 @@
    "text": "I was offered $256,000 for the @pride username on Telegram.\n\nI don’t need the username.\n\nBut if I sell, does that mean I sold my pride? 🤔",
    "image": null,
    "url": "https://t.me/durov/567",
-   "topics": [
-    "Технологии"
-   ]
-  },
-  {
-   "id": "durov/566",
-   "num": 566,
-   "channel": "durov",
-   "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/lVQ7evlx4MuAXRXfgyTm2iLJaQN6Mzh74uFrXznzsiFVSZWFuz2nJRnpjtNonyw7c2Inm0f8WSl7t7B1Ju06xzoWfeiHe_v8YwvFNQEe-OXPdwQgvww0sR4GLhj4VLjhzJ_kmqrjC5qzKffyUaMI7TSrWBXIVFN9_a3ylvn9A8dOuoQemMq-UmQYBV9or-Vk-1jAXOLqP0EcqC5mfgu9D06_K-6p1AFHrPEiAW6B5aj_WDjQoLS6XAFoyiB8i2f86LBodFNiWOx8_E9MEOuijXrzOxN8T_tc9vPjsiOqYo_yNRgE7YBou1dcMyDkHSV9uNsK4fMthxhPhH349MLM3g.jpg",
-   "date": "2026-11-19T22:12:20+00:00",
-   "text": "Apple finally made a phone that’s both too big and too small.\n\nIt folds in half. Just like your enthusiasm.\n\nWe still made Telegram look incredible at both wrong sizes.\n\nWe do a lot of charity work.",
-   "image": "https://cdn4.telesco.pe/file/XlOsUpgDxYSnB5lJegNtcGprYxaz9Lo4_6e4aU1aGnGs6p4zAGsAainuFIVj1D4h2PwIABkR80Ezl8jdqlHQ97zTJ-ovnYecT9QkZrOmKcOSslQcAxSxxmdy61-9wsp4ZC00ZUQvAp0_RHoPU9q00QklUnUZt_F74UqAStMm4Ud889vvqUQOui4s9zoBw3cLp4GbrReIR2OcZVrQrvq7_wzOxGqgoCkrKLwEiQ1KxSSci2IARQ1yItUoegvkj8a9WKpjRJerVzE5MSmr3nWW6IAHQMeH-IJIdbTAFa9WUexZvdwrXKdxyw0P55iovO2ii2zGqEt6RUsHKYXqDQishQ",
-   "url": "https://t.me/durov/566",
    "topics": [
     "Технологии"
    ]
