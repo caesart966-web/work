@@ -1,6 +1,6 @@
 {
  "title": "Мои новости",
- "updated": "2026-12-20T19:29:08+00:00",
+ "updated": "2026-12-20T22:44:28+00:00",
  "topics": [
   "СРО и стройка",
   "Технологии"
@@ -129,20 +129,6 @@
    "text": "The least realistic thing about GTA VI is that Jason and Lucia run a whole criminal operation without a single Telegram group.",
    "image": null,
    "url": "https://t.me/durov/569",
-   "topics": [
-    "Технологии"
-   ]
-  },
-  {
-   "id": "durov/567",
-   "num": 567,
-   "channel": "durov",
-   "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/mivmU7vclh2ipcj4AkjiYLIwV2GfwhLsdS1521UmhB-EKZrDr_wJdU181c5xJqLkVFzZPkKByGWxrY90KXihWHpFTs9Aup4hkJW7F-p8zDbBs50sWHN27419iYoR2mlPpRA9Z6-R1bs3nB0uEypgVOhAqlSsJsA7KuAaETiccxtYAunWUOv4xsmUU5RF0MA--VR5vHofR8K0z75X7jSt0YmT94ltuUdEUV58PkwB-3kyDNTQN6G0hePjqhTxp95CriCqiYeUZiuMoYJF7nOQYFohK5NRYi355RMMElY4-GbEJWZqkjmcm8iOjpG9p7K6AvCzGMdUENIGwUSayodURQ.jpg",
-   "date": "2026-11-20T20:47:30+00:00",
-   "text": "I was offered $256,000 for the @pride username on Telegram.\n\nI don’t need the username.\n\nBut if I sell, does that mean I sold my pride? 🤔",
-   "image": null,
-   "url": "https://t.me/durov/567",
    "topics": [
     "Технологии"
    ]
