@@ -1,6 +1,6 @@
 {
  "title": "Мои новости",
- "updated": "2026-12-25T08:44:38+00:00",
+ "updated": "2026-12-25T16:20:36+00:00",
  "topics": [
   "СРО и стройка",
   "Технологии"
@@ -87,20 +87,6 @@
    "text": "Telegram gifts are the only NFTs still alive.\n\n📈 They are up 2.5x since issuance 1–2 years ago, despite crypto winter.\n\nThis week, P2P gift trading on Telegram moved on-chain:\n\n— Sales & offers run on smart contracts.\n\n— Grams go instantly to sellers' wallets.\n\n— Fees cut from 10% to 2% 🎉",
    "image": null,
    "url": "https://t.me/durov/574",
-   "topics": [
-    "Технологии"
-   ]
-  },
-  {
-   "id": "durov/573",
-   "num": 573,
-   "channel": "durov",
-   "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/rXzwVKoTzd2nRZpoCqyDEW_Nahxbrs_CNJEbzyc9ib__HZiADw0MhSOeaC7FJp29OYy10Myn2L9kUitbpVyK9OPWbwRPKClpd9gRed_j_dgYz04FwF484VBmLyar3x3L2Qcy-7DxJi6RzACFtxIqyzZmw5_L_6N3xi9iGSCPuWN0SSrc14zUB9Vlhi9wTaawmHTK_suMm4h4yd57Ar0YOhiOCSh06vv9aobcWvVNQUzpLmwko72pEpNETZ0vuZ5y0hHUQDtN7qD3pKxb-OdceWalwVWvrONUAK3PCzRyx38UYABXpzh54zWn2ai5z9i2eCt-wwRc-GZnjwHcH9BChQ.jpg",
-   "date": "2026-11-25T12:56:51+00:00",
-   "text": "Someone offered me $1M for the @liar username on Telegram.  I want to believe the money is real.  But it's hard to trust a man who wants to be known as @liar 🤔",
-   "image": null,
-   "url": "https://t.me/durov/573",
    "topics": [
     "Технологии"
    ]
