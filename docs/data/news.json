@@ -1,6 +1,6 @@
 {
  "title": "Мои новости",
- "updated": "2026-12-26T15:08:02+00:00",
+ "updated": "2026-12-26T19:35:52+00:00",
  "topics": [
   "СРО и стройка",
   "Технологии"
@@ -15,7 +15,7 @@
    "avatar": "https://cdn4.telesco.pe/file/TRVwiVKBVvfKoMN--9VIqxYEJlvcOMAAdWtRleRc5Sy1W3yR42Hnfg_cppiFOx2bFcSK5JiCYRdYFB2Ns9i4xKMH1RNCJ8FvWQ1DyDV9vQJY28l-yWH88vZxEpvvCM9iHH-QyxrCLhgly0ZNvwhZonrViuTV_v9cCRNB0CYrnOScC1hQ0iaAyDelret8h-xTpnNPdARTaXbPG4SywJLTMo13ZCPLMtZToYUt3eUG4IJoqvMDSfrWikCN_ibB04h0UYJUgAv7v9-NNcxPkCS_2ajJMOolfDCpku8x4QWN-Lim2dNwPdC9OnHvhzROFGYcGhNToIW9fbimdnBhNYApEw.jpg",
    "date": "2026-12-09T19:30:05+00:00",
    "text": "AI lets you build an app in minutes.\nBut Apple can still take months to approve it.\nThat review process won't survive the AI age.\n\nOn Telegram, you can launch and update Mini Apps instantly.\nUsers don't need to sign up. Monetization and viral mechanics are already built in.",
-   "image": "https://cdn4.telesco.pe/file/iQ4xU9cXNmLZBxGsj5BgBTUcuPb3wviym0ZurCQrIeNPJ6xyJZlkqQasXD0FbshWVR-_88dkptPhqwz70fQuk3NrxoPmsp2RWG-0vqGMH8fatq77yQgNEK3PtUvWSnU7jvcj9hzQENZ6W5nLUnuTE7YJq22GZcT3UL6m4pAYAJac30I1ppcknl5atw2x8Bn4ljDcZUouhAdn9GqfouN-jXzHRBG4j_wJr_rWTXW6RQ81wpOvJkXu5RCAVL5V9wyM2f-dh4Y0sF3pjgZ1h9FjSNS1pAJ6Q_tQrilxwfLILx3uy8hWftQJ8CG3RYKuRecnP_k263_HQ_ejOOQeyLKbMw.jpg",
+   "image": "https://cdn4.telesco.pe/file/qkHy_Q9ADsbcnOXd-Rcj4CU65JNx6cn13AQO4HKWRGt7OsSL97ATQAXKHZ7GhoVzJdTzchXoTgopLMZQqbsybhFMmKLw6sRS7PYfydcqHLb7QE-4I-WtRezsKqt3c2cSRlr7HIu7vWA8dDuKcS9-dQALc0lUgNQ2G3aXs_6eynITuaTqhOEAUX2owVc3KHcRkYbeObBt44bSNxkL47XPHX4hr1fY5GrHgAMsVx6O_NMX4x-jZsHsPCx2ewtFz1YhP5MJ-R3B5SY9AaF106TmDrDyXBjLJO699ZtbTn4oQDwRz79FoLA1LzcDZEiJ1bKo12Uvx1WgXzOhxJY-if-Ugg.jpg",
    "url": "https://t.me/durov/584",
    "topics": [
     "Технологии"
@@ -73,20 +73,6 @@
    "text": "🇪🇸 In February, we warned users in Spain about Sánchez’s attacks on digital freedom.\n\nNow his regulator is “investigating” Telegram — claiming our warning may have violated GDPR.\n\nIf the goal was silence, expect disappointment.\n\nGDPR protects privacy. Not politicians from criticism.",
    "image": null,
    "url": "https://t.me/durov/578",
-   "topics": [
-    "Технологии"
-   ]
-  },
-  {
-   "id": "durov/574",
-   "num": 574,
-   "channel": "durov",
-   "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/TRVwiVKBVvfKoMN--9VIqxYEJlvcOMAAdWtRleRc5Sy1W3yR42Hnfg_cppiFOx2bFcSK5JiCYRdYFB2Ns9i4xKMH1RNCJ8FvWQ1DyDV9vQJY28l-yWH88vZxEpvvCM9iHH-QyxrCLhgly0ZNvwhZonrViuTV_v9cCRNB0CYrnOScC1hQ0iaAyDelret8h-xTpnNPdARTaXbPG4SywJLTMo13ZCPLMtZToYUt3eUG4IJoqvMDSfrWikCN_ibB04h0UYJUgAv7v9-NNcxPkCS_2ajJMOolfDCpku8x4QWN-Lim2dNwPdC9OnHvhzROFGYcGhNToIW9fbimdnBhNYApEw.jpg",
-   "date": "2026-11-26T15:26:13+00:00",
-   "text": "Telegram gifts are the only NFTs still alive.\n\n📈 They are up 2.5x since issuance 1–2 years ago, despite crypto winter.\n\nThis week, P2P gift trading on Telegram moved on-chain:\n\n— Sales & offers run on smart contracts.\n\n— Grams go instantly to sellers' wallets.\n\n— Fees cut from 10% to 2% 🎉",
-   "image": null,
-   "url": "https://t.me/durov/574",
    "topics": [
     "Технологии"
    ]
