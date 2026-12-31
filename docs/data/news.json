@@ -1,6 +1,6 @@
 {
  "title": "Мои новости",
- "updated": "2026-12-31T17:45:08+00:00",
+ "updated": "2026-12-31T23:16:40+00:00",
  "topics": [
   "СРО и стройка",
   "Технологии"
@@ -59,20 +59,6 @@
    "text": "The \"RCE\" was an FFmpeg bug, fixed this summer in 8.1.2.\n\nTelegram iOS/Android moved to it months ago, so updated apps are safe.\n\nMost apps that play audio or video use FFmpeg (Instagram, TikTok, WA etc) — so the issue wasn't Telegram-specific.\n\nKeep calm — and keep your apps updated 😌",
    "image": null,
    "url": "https://t.me/durov/581",
-   "topics": [
-    "Технологии"
-   ]
-  },
-  {
-   "id": "durov/580",
-   "num": 580,
-   "channel": "durov",
-   "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/DOMueNqeYr5gU9Q18gmpO3NZ9gguV-NksbZb7U5v4WpaY7YV1_B0PscWX42thwEYWfr1KwqMWvUBp_sF_k5aCGET-jzrIymsw5W1lT5NGZ0yETYuKJhVsfMNa9DUFqjolGA4gvBalLwnu_TomsGghoQII12pjIRBhZsoJmkGAsWfOtBB_OBe1XZZdp4HlwuqKUljg1pkkXDLMMGAuTRQU7v5NgIYPP6alQoUhJb3D-juwlloqHvlPKm1Olj5QGMkLqO346i9Eg1vjALSCDdxMk3gWy_nrJ9M8s5HspcIf7JiKL31HU2yEfXfsTaCKSjhtIedP0z5FHXlwYYZlety1g.jpg",
-   "date": "2026-12-01T19:16:53+00:00",
-   "text": "Speed gains across Telegram apps in the last 7 weeks:\n\n💬 Chat updates — 5× faster\n🚀 Video downloads — 4× faster\n👥 Opening groups — 8× faster\n📞 Call connection — 3× faster\n⚡️ File uploads — 3× faster\n\nThe fastest messaging app got faster.\nOur loading spinner is job-hunting 🥲",
-   "image": null,
-   "url": "https://t.me/durov/580",
    "topics": [
     "Технологии"
    ]
