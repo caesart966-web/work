@@ -1,6 +1,6 @@
 {
  "title": "Мои новости",
- "updated": "2027-01-02T01:29:01+00:00",
+ "updated": "2027-01-02T08:23:29+00:00",
  "topics": [
   "СРО и стройка",
   "Технологии"
@@ -12,7 +12,7 @@
    "num": 585,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/Fxabw9oDOP9Aa-GXVCCth3qL4gf_E3UGREac8FBQ4nenX2x0aN28K5hKJ83I71vJuW7fLigCEaz7vqsjwJApkB8uVM69ejrMSwh1gbPwqIePdN9cJvvSOVMIUUuEM2bSplgeDNYfZEYkgXuWaRgDS4kzSQxuD3JdV0nkCNkjzZXA4G9jBPZq_bVjbDNbZ1MXlLOj8tb36Kn3lo3O3V-VOnTxp_aH3DWXxr1BNf22ANPxp5y5Nz2K61l0ibqWS5lfh4HXp5sbYyQdGvQqx2_CG7eiINMIGcOZB4oEoXgxDAJInGFyjQSEG8AalmpJfxiY0DrHv9JGbXRs9K0Ipm5dOA.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/tDBePA0ZbYndb4PhoQBP9ngIpl8NTvB_ZbAMIGeQ9dB3inBnSgZimzKJWiVmyGG2oelvHf4RPThkVeUVYPqtrjjLTsAGKiztY2QEgE6FMn4NjjMLWLupUbO3_tw0FPkRN29CwT5Gw85Fa4sfCt7MTkRmQbomT6l4eqa5OQMUtHd68howMxLdXFFUKOXB-zZ0zMnSC9k3dN37llJOAW8d3myUXerv2S0mDa_CMvvbOUKxRppNeTbPbJNC0x_FLE3dcNySEe6PggK7m5YQ-AggiWwSHtCI8jd-DOfYJN2OOvJcJlQf4yeK1b_Pa3PjpzaqdNr2sb5ROYYILVhGegonaA.jpg",
    "date": "2026-12-29T14:21:09+00:00",
    "text": "Telegram’s TinyASR is now the #1 model on Hugging Face across all categories.\n\nIt’s the best on-device speech-to-text model in 75 languages.\n\nWe trained it for our apps, but anyone can use it for free in their own projects 🤝",
    "image": "https://cdn4.telesco.pe/file/Is7qliGS9hmo3SIOtvT1Aj245AdMqq_EnDXgLoDp96UpmHdbVg7Rk0363z2Dh2_5-0P7ZU4ekFa0yzXu7gQKtQVd_Dwj4yfywccurWYE6KFlBK_nx2LAIuFeXnbqvFhCdNpB26SuA8ROdi-a71me7KqAHjwG8mT6fe9TC2cqD9NZgRDOTYHYE9QEh_5faTXuUWS9Z4XPjGUbIf_LWANEV24fxDKDDZQh4HYp4eTD4o9UGgX7usdGr9GmsdFGPOhYsUvLjY47NGwwa7kZovEUXAwG9o8CHPhTfwmuOpnBXIxChfoEfyciJDGXE7xmxT8kNrs7kAea6PbgnUbcvuYoQw.jpg",
@@ -26,7 +26,7 @@
    "num": 584,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/Fxabw9oDOP9Aa-GXVCCth3qL4gf_E3UGREac8FBQ4nenX2x0aN28K5hKJ83I71vJuW7fLigCEaz7vqsjwJApkB8uVM69ejrMSwh1gbPwqIePdN9cJvvSOVMIUUuEM2bSplgeDNYfZEYkgXuWaRgDS4kzSQxuD3JdV0nkCNkjzZXA4G9jBPZq_bVjbDNbZ1MXlLOj8tb36Kn3lo3O3V-VOnTxp_aH3DWXxr1BNf22ANPxp5y5Nz2K61l0ibqWS5lfh4HXp5sbYyQdGvQqx2_CG7eiINMIGcOZB4oEoXgxDAJInGFyjQSEG8AalmpJfxiY0DrHv9JGbXRs9K0Ipm5dOA.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/tDBePA0ZbYndb4PhoQBP9ngIpl8NTvB_ZbAMIGeQ9dB3inBnSgZimzKJWiVmyGG2oelvHf4RPThkVeUVYPqtrjjLTsAGKiztY2QEgE6FMn4NjjMLWLupUbO3_tw0FPkRN29CwT5Gw85Fa4sfCt7MTkRmQbomT6l4eqa5OQMUtHd68howMxLdXFFUKOXB-zZ0zMnSC9k3dN37llJOAW8d3myUXerv2S0mDa_CMvvbOUKxRppNeTbPbJNC0x_FLE3dcNySEe6PggK7m5YQ-AggiWwSHtCI8jd-DOfYJN2OOvJcJlQf4yeK1b_Pa3PjpzaqdNr2sb5ROYYILVhGegonaA.jpg",
    "date": "2026-12-09T19:30:05+00:00",
    "text": "AI lets you build an app in minutes.\nBut Apple can still take months to approve it.\nThat review process won't survive the AI age.\n\nOn Telegram, you can launch and update Mini Apps instantly.\nUsers don't need to sign up. Monetization and viral mechanics are already built in.",
    "image": "https://cdn4.telesco.pe/file/aGe02-n-cri9dlbGN9UWqFyUM0FN84yRWsVWx2BKUTSuTwM1R6p-Sv8rCiPwYK-99r9jg7JxKrRJJD4_O1adIpnY13qJQetklMwMHk37CrtBlxIQHfHpzM7yer2GjcEWOzY2K_mbev7BCkiZWTjfF53mPisdHHR05nInJ_iTs93SINFWtEH5W4kKclJ9DsYddUewxBuwxaeMJSuxDUtrnW5zpuQfHSdcUE0aEGUopdIMcdHMZaGkclJ46oujV_1KTeGP4Oo2S2DHT8Gy2TywmjCpxs3KPwI5w0xORQdO4jKInXmV9DiIAhlgbzvLOnROFmcVk3FxqS7edFXu2iFpaQ.jpg",
@@ -40,7 +40,7 @@
    "num": 583,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/Fxabw9oDOP9Aa-GXVCCth3qL4gf_E3UGREac8FBQ4nenX2x0aN28K5hKJ83I71vJuW7fLigCEaz7vqsjwJApkB8uVM69ejrMSwh1gbPwqIePdN9cJvvSOVMIUUuEM2bSplgeDNYfZEYkgXuWaRgDS4kzSQxuD3JdV0nkCNkjzZXA4G9jBPZq_bVjbDNbZ1MXlLOj8tb36Kn3lo3O3V-VOnTxp_aH3DWXxr1BNf22ANPxp5y5Nz2K61l0ibqWS5lfh4HXp5sbYyQdGvQqx2_CG7eiINMIGcOZB4oEoXgxDAJInGFyjQSEG8AalmpJfxiY0DrHv9JGbXRs9K0Ipm5dOA.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/tDBePA0ZbYndb4PhoQBP9ngIpl8NTvB_ZbAMIGeQ9dB3inBnSgZimzKJWiVmyGG2oelvHf4RPThkVeUVYPqtrjjLTsAGKiztY2QEgE6FMn4NjjMLWLupUbO3_tw0FPkRN29CwT5Gw85Fa4sfCt7MTkRmQbomT6l4eqa5OQMUtHd68howMxLdXFFUKOXB-zZ0zMnSC9k3dN37llJOAW8d3myUXerv2S0mDa_CMvvbOUKxRppNeTbPbJNC0x_FLE3dcNySEe6PggK7m5YQ-AggiWwSHtCI8jd-DOfYJN2OOvJcJlQf4yeK1b_Pa3PjpzaqdNr2sb5ROYYILVhGegonaA.jpg",
    "date": "2026-12-08T15:54:31+00:00",
    "text": "Locked out of your Telegram account?\n\nWe’ve set up a recovery page to help you get back in:\n\nhttps://telegram.org/restore\n\nMy DMs can finally retire from account recovery. 😌",
    "image": null,
@@ -54,7 +54,7 @@
    "num": 581,
    "channel": "durov",
    "channel_title": "Pavel Durov",
-   "avatar": "https://cdn4.telesco.pe/file/Fxabw9oDOP9Aa-GXVCCth3qL4gf_E3UGREac8FBQ4nenX2x0aN28K5hKJ83I71vJuW7fLigCEaz7vqsjwJApkB8uVM69ejrMSwh1gbPwqIePdN9cJvvSOVMIUUuEM2bSplgeDNYfZEYkgXuWaRgDS4kzSQxuD3JdV0nkCNkjzZXA4G9jBPZq_bVjbDNbZ1MXlLOj8tb36Kn3lo3O3V-VOnTxp_aH3DWXxr1BNf22ANPxp5y5Nz2K61l0ibqWS5lfh4HXp5sbYyQdGvQqx2_CG7eiINMIGcOZB4oEoXgxDAJInGFyjQSEG8AalmpJfxiY0DrHv9JGbXRs9K0Ipm5dOA.jpg",
+   "avatar": "https://cdn4.telesco.pe/file/tDBePA0ZbYndb4PhoQBP9ngIpl8NTvB_ZbAMIGeQ9dB3inBnSgZimzKJWiVmyGG2oelvHf4RPThkVeUVYPqtrjjLTsAGKiztY2QEgE6FMn4NjjMLWLupUbO3_tw0FPkRN29CwT5Gw85Fa4sfCt7MTkRmQbomT6l4eqa5OQMUtHd68howMxLdXFFUKOXB-zZ0zMnSC9k3dN37llJOAW8d3myUXerv2S0mDa_CMvvbOUKxRppNeTbPbJNC0x_FLE3dcNySEe6PggK7m5YQ-AggiWwSHtCI8jd-DOfYJN2OOvJcJlQf4yeK1b_Pa3PjpzaqdNr2sb5ROYYILVhGegonaA.jpg",
    "date": "2026-12-07T13:34:44+00:00",
    "text": "The \"RCE\" was an FFmpeg bug, fixed this summer in 8.1.2.\n\nTelegram iOS/Android moved to it months ago, so updated apps are safe.\n\nMost apps that play audio or video use FFmpeg (Instagram, TikTok, WA etc) — so the issue wasn't Telegram-specific.\n\nKeep calm — and keep your apps updated 😌",
    "image": null,
